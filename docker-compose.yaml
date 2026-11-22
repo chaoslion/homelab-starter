@@ -33,15 +33,5 @@ services:
       REGISTRY_SECURED: "false"
       CATALOG_ELEMENTS_LIMIT: 1000
 
-  dockhand:
-    image: fnsys/dockhand:v1.0.44
-    container_name: dockhand
-    restart: unless-stopped
-    ports:
-      - 3000:3000
-    volumes:
-      - /var/run/docker.sock:/var/run/docker.sock
-      - ./homelab-dockhand/data:/app/data
-
 volumes:
   storage-registry: {}
