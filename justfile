@@ -1,4 +1,4 @@
-mod homelab "~/.ansible/collections/ansible_collections/homelab/nodes/playbooks/files/just/homelab.just"
+mod homelab "collections/ansible_collections/homelab/nodes/playbooks/files/just/homelab.just"
 
 [default]
 _default:
